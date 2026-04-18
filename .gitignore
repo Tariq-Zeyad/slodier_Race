@@ -1,0 +1,30 @@
+	# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+*.h5
+*.joblib
+
+# Large files (data & models)
+data/
+models/
+*.csv
+*.zip
+*.tar.gz
+
+# Conda / Environment
+env/
+venv/
+anaconda3/
+*.env
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
